@@ -1,0 +1,357 @@
+<!DOCTYPE DEXXMLDoc SYSTEM "DEXXMLDoc.DTD">
+<DEXXMLDoc name="Paper helicopter fractional factorial.dxpx" creator="DX11" version="11.0.5.0">
+<designInfo studyType="Factorial" studySubType="Randomized" designType="Factorial2" noOfRuns="16" noOfFactors="8" noOfResponses="1">
+<designNotes>This data file created by Design-Expert 13.</designNotes>
+</designInfo>
+<blockInfo>
+<block code="0" name="Block 1"/>
+</blockInfo>
+<factorInfo>
+<factor id="A" name="Paper type" unit="" type="Categoric">
+<categoric noOfLevels="2" contrasts="Nominal">
+<level name="Regular"/>
+<level name="Bond"/>
+</categoric>
+</factor>
+<factor id="B" name="Wing length" unit="" type="Numeric">
+<numeric format="General" low="3" high="4.75" stdDev="0"/>
+</factor>
+<factor id="C" name="Body length" unit="" type="Numeric">
+<numeric format="General" low="3" high="4.75" stdDev="0"/>
+</factor>
+<factor id="D" name="Body width" unit="" type="Numeric">
+<numeric format="General" low="1.25" high="2" stdDev="0"/>
+</factor>
+<factor id="E" name="Fold" unit="" type="Categoric">
+<categoric noOfLevels="2" contrasts="Nominal">
+<level name="No"/>
+<level name="Yes"/>
+</categoric>
+</factor>
+<factor id="F" name="Taped body" unit="" type="Categoric">
+<categoric noOfLevels="2" contrasts="Nominal">
+<level name="No"/>
+<level name="Yes"/>
+</categoric>
+</factor>
+<factor id="G" name="Paper clip" unit="" type="Categoric">
+<categoric noOfLevels="2" contrasts="Nominal">
+<level name="No"/>
+<level name="Yes"/>
+</categoric>
+</factor>
+<factor id="H" name="Taped wing" unit="" type="Categoric">
+<categoric noOfLevels="2" contrasts="Nominal">
+<level name="No"/>
+<level name="Yes"/>
+</categoric>
+</factor>
+</factorInfo>
+<constraintInfo/>
+<responseInfo>
+<response id="1" name="Flight time" unit="" type="Normal" format="General" modelBase="Factorial" stdDevSource="ANOVA" stdDev="Missing"/>
+</responseInfo>
+<guiState>
+<designLayout>
+<visibleColumns>
+<column type="stdorder">
+<width>35</width>
+</column>
+<column type="runorder">
+<width>35</width>
+</column>
+<column id="A" type="factor">
+<width>95</width>
+</column>
+<column id="B" type="factor">
+<width>95</width>
+</column>
+<column id="C" type="factor">
+<width>95</width>
+</column>
+<column id="D" type="factor">
+<width>95</width>
+</column>
+<column id="E" type="factor">
+<width>95</width>
+</column>
+<column id="F" type="factor">
+<width>95</width>
+</column>
+<column id="G" type="factor">
+<width>95</width>
+</column>
+<column id="H" type="factor">
+<width>95</width>
+</column>
+<column id="1" type="response">
+<width>95</width>
+</column>
+</visibleColumns>
+</designLayout>
+<graphSettings>
+<graphArea name="GraphColumns">
+<colorBy type="runOrder"/>
+</graphArea>
+<graphArea name="EffectsNoRestriction"/>
+<graphArea name="GraphicalOptimization">
+<space>
+<codedPoint>
+<codedValue>0</codedValue>
+<codedValue>0</codedValue>
+<codedValue>0</codedValue>
+<codedValue>0</codedValue>
+<codedValue>0</codedValue>
+<codedValue>0</codedValue>
+<codedValue>0</codedValue>
+<codedValue>0</codedValue>
+</codedPoint>
+<axis index="0">0</axis>
+<axis index="1">4</axis>
+<axis index="2">-1</axis>
+<axis index="3">-1</axis>
+</space>
+</graphArea>
+<graphArea name="NumericalOptimization">
+<space>
+<codedPoint>
+<codedValue>0</codedValue>
+<codedValue>0</codedValue>
+<codedValue>0</codedValue>
+<codedValue>0</codedValue>
+<codedValue>0</codedValue>
+<codedValue>0</codedValue>
+<codedValue>0</codedValue>
+<codedValue>0</codedValue>
+</codedPoint>
+<axis index="0">0</axis>
+<axis index="1">4</axis>
+<axis index="2">-1</axis>
+<axis index="3">-1</axis>
+</space>
+</graphArea>
+</graphSettings>
+<perspectives>
+<report name="diagnostics_notebook_Flight time" width="1536" height="864">69940270613f5664004fedde00000002=+0|699416f0613f5664004fee5f00000003=1,*2,6|69941980613f5664004fee6400000004=+4,5|6993ffe0613f5664004fee6800000005=+3,7,8,9,10@layout2|name=dummy;caption=;state=2098174;dir=3;layer=0;row=0;pos=0;prop=100000;bestw=180;besth=180;minw=180;minh=180;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=69940270613f5664004fedde00000002;caption=;state=2098172;dir=5;layer=0;row=0;pos=0;prop=100000;bestw=636;besth=322;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=699416f0613f5664004fee5f00000003;caption=;state=2098172;dir=2;layer=4;row=0;pos=0;prop=100000;bestw=660;besth=322;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=69941980613f5664004fee6400000004;caption=;state=2098172;dir=3;layer=5;row=0;pos=0;prop=100000;bestw=648;besth=340;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=6993ffe0613f5664004fee6800000005;caption=;state=2098172;dir=3;layer=5;row=0;pos=1;prop=100000;bestw=648;besth=340;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|dock_size(5,0,0)=202|dock_size(2,4,0)=662|dock_size(3,5,0)=342|</report>
+<report name="effects_notebook_Flight time" width="1536" height="864">699416f0613f563f004f609d00000002=+0,1|69940500613f5640004f622400000003=2,*3@layout2|name=dummy;caption=;state=2098174;dir=3;layer=0;row=0;pos=0;prop=100000;bestw=180;besth=180;minw=180;minh=180;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=699416f0613f563f004f609d00000002;caption=;state=2098172;dir=5;layer=0;row=0;pos=0;prop=100000;bestw=652;besth=678;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=69940500613f5640004f622400000003;caption=;state=2098172;dir=2;layer=2;row=0;pos=0;prop=100000;bestw=660;besth=678;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|dock_size(5,0,0)=202|dock_size(2,2,0)=662|</report>
+<report name="main_frame" width="1552" height="840">layout2|name=main_toolbar;caption=Toolbar;state=2106108;dir=1;layer=10;row=0;pos=0;prop=100000;bestw=441;besth=37;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=start_screen;caption=;state=258;dir=5;layer=0;row=0;pos=0;prop=100000;bestw=0;besth=0;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=navigation_tree;caption=Navigation Pane;state=5628;dir=4;layer=1;row=0;pos=0;prop=100000;bestw=200;besth=600;minw=40;minh=40;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=node_view;caption=;state=4352;dir=5;layer=0;row=0;pos=0;prop=100000;bestw=16;besth=16;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=Layout Tool;caption=;state=2110204;dir=1;layer=10;row=0;pos=443;prop=100000;bestw=242;besth=37;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=Effects Tool;caption=;state=2110204;dir=1;layer=10;row=0;pos=687;prop=100000;bestw=268;besth=37;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|dock_size(1,10,0)=39|dock_size(5,0,0)=10|dock_size(4,1,0)=200|</report>
+<report name="modelgraph_notebook_Flight time" width="1536" height="864">6993ffe0613f568100505fba00000002=*0@layout2|name=dummy;caption=;state=2098174;dir=3;layer=0;row=0;pos=0;prop=100000;bestw=660;besth=340;minw=660;minh=340;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=6993ffe0613f568100505fba00000002;caption=;state=2098172;dir=5;layer=0;row=0;pos=0;prop=100000;bestw=1318;besth=678;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|dock_size(5,0,0)=202|</report>
+<report name="report_anova_Flight time" width="1536" height="864">69940790613f56db0051c03500000002=*0|69940f40613f56db0051c0c800000003=+1,2|69940a20613f56db0051c0ce00000004=+3,4,5@layout2|name=dummy;caption=;state=2098174;dir=3;layer=0;row=0;pos=0;prop=100000;bestw=180;besth=180;minw=180;minh=180;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=69940790613f56db0051c03500000002;caption=;state=2098172;dir=5;layer=0;row=0;pos=0;prop=100000;bestw=636;besth=668;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=69940f40613f56db0051c0c800000003;caption=;state=2098172;dir=2;layer=3;row=0;pos=0;prop=100000;bestw=660;besth=331;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=69940a20613f56db0051c0ce00000004;caption=;state=2098172;dir=2;layer=3;row=0;pos=1;prop=100000;bestw=660;besth=331;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|dock_size(5,0,0)=202|dock_size(2,3,0)=662|</report>
+</perspectives>
+</guiState>
+<designModel terms="16">
+<designTerm id="0" coef="1" term="Intercept"/>
+<designTerm id="1" coef="1" term="A"/>
+<designTerm id="2" coef="1" term="B"/>
+<designTerm id="3" coef="1" term="C"/>
+<designTerm id="4" coef="1" term="D"/>
+<designTerm id="5" coef="1" term="E"/>
+<designTerm id="6" coef="1" term="F"/>
+<designTerm id="7" coef="1" term="G"/>
+<designTerm id="8" coef="1" term="H"/>
+<designTerm id="9" coef="1" term="AB"/>
+<designTerm id="10" coef="1" term="AC"/>
+<designTerm id="11" coef="1" term="AD"/>
+<designTerm id="12" coef="1" term="AE"/>
+<designTerm id="13" coef="1" term="AF"/>
+<designTerm id="14" coef="1" term="AG"/>
+<designTerm id="15" coef="1" term="AH"/>
+</designModel>
+<run stdNo="4" dsnId="5" runNo="1" blockNo="0" blockName="Block 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">Bond</facActual>
+<facActual id="B">4.75</facActual>
+<facActual id="C">3</facActual>
+<facActual id="D">1.25</facActual>
+<facActual id="E">No</facActual>
+<facActual id="F">Yes</facActual>
+<facActual id="G">Yes</facActual>
+<facActual id="H">No</facActual>
+<resVal id="1">2.7</resVal>
+</run>
+<run stdNo="8" dsnId="9" runNo="2" blockNo="0" blockName="Block 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">Bond</facActual>
+<facActual id="B">4.75</facActual>
+<facActual id="C">4.75</facActual>
+<facActual id="D">1.25</facActual>
+<facActual id="E">Yes</facActual>
+<facActual id="F">No</facActual>
+<facActual id="G">No</facActual>
+<facActual id="H">No</facActual>
+<resVal id="1">3</resVal>
+</run>
+<run stdNo="10" dsnId="11" runNo="3" blockNo="0" blockName="Block 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">Bond</facActual>
+<facActual id="B">3</facActual>
+<facActual id="C">3</facActual>
+<facActual id="D">2</facActual>
+<facActual id="E">Yes</facActual>
+<facActual id="F">Yes</facActual>
+<facActual id="G">No</facActual>
+<facActual id="H">No</facActual>
+<resVal id="1">2.6</resVal>
+</run>
+<run stdNo="7" dsnId="8" runNo="4" blockNo="0" blockName="Block 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">Regular</facActual>
+<facActual id="B">4.75</facActual>
+<facActual id="C">4.75</facActual>
+<facActual id="D">1.25</facActual>
+<facActual id="E">No</facActual>
+<facActual id="F">No</facActual>
+<facActual id="G">Yes</facActual>
+<facActual id="H">Yes</facActual>
+<resVal id="1">2.9</resVal>
+</run>
+<run stdNo="14" dsnId="15" runNo="5" blockNo="0" blockName="Block 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">Bond</facActual>
+<facActual id="B">3</facActual>
+<facActual id="C">4.75</facActual>
+<facActual id="D">2</facActual>
+<facActual id="E">No</facActual>
+<facActual id="F">No</facActual>
+<facActual id="G">Yes</facActual>
+<facActual id="H">No</facActual>
+<resVal id="1">2.2</resVal>
+</run>
+<run stdNo="3" dsnId="4" runNo="6" blockNo="0" blockName="Block 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">Regular</facActual>
+<facActual id="B">4.75</facActual>
+<facActual id="C">3</facActual>
+<facActual id="D">1.25</facActual>
+<facActual id="E">Yes</facActual>
+<facActual id="F">Yes</facActual>
+<facActual id="G">No</facActual>
+<facActual id="H">Yes</facActual>
+<resVal id="1">3.5</resVal>
+</run>
+<run stdNo="5" dsnId="6" runNo="7" blockNo="0" blockName="Block 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">Regular</facActual>
+<facActual id="B">3</facActual>
+<facActual id="C">4.75</facActual>
+<facActual id="D">1.25</facActual>
+<facActual id="E">Yes</facActual>
+<facActual id="F">Yes</facActual>
+<facActual id="G">Yes</facActual>
+<facActual id="H">No</facActual>
+<resVal id="1">2</resVal>
+</run>
+<run stdNo="15" dsnId="16" runNo="8" blockNo="0" blockName="Block 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">Regular</facActual>
+<facActual id="B">4.75</facActual>
+<facActual id="C">4.75</facActual>
+<facActual id="D">2</facActual>
+<facActual id="E">No</facActual>
+<facActual id="F">Yes</facActual>
+<facActual id="G">No</facActual>
+<facActual id="H">No</facActual>
+<resVal id="1">3</resVal>
+</run>
+<run stdNo="13" dsnId="14" runNo="9" blockNo="0" blockName="Block 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">Regular</facActual>
+<facActual id="B">3</facActual>
+<facActual id="C">4.75</facActual>
+<facActual id="D">2</facActual>
+<facActual id="E">Yes</facActual>
+<facActual id="F">No</facActual>
+<facActual id="G">No</facActual>
+<facActual id="H">Yes</facActual>
+<resVal id="1">1.9</resVal>
+</run>
+<run stdNo="12" dsnId="13" runNo="10" blockNo="0" blockName="Block 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">Bond</facActual>
+<facActual id="B">4.75</facActual>
+<facActual id="C">3</facActual>
+<facActual id="D">2</facActual>
+<facActual id="E">No</facActual>
+<facActual id="F">No</facActual>
+<facActual id="G">No</facActual>
+<facActual id="H">Yes</facActual>
+<resVal id="1">3.7</resVal>
+</run>
+<run stdNo="6" dsnId="7" runNo="11" blockNo="0" blockName="Block 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">Bond</facActual>
+<facActual id="B">3</facActual>
+<facActual id="C">4.75</facActual>
+<facActual id="D">1.25</facActual>
+<facActual id="E">No</facActual>
+<facActual id="F">Yes</facActual>
+<facActual id="G">No</facActual>
+<facActual id="H">Yes</facActual>
+<resVal id="1">2.3</resVal>
+</run>
+<run stdNo="2" dsnId="3" runNo="12" blockNo="0" blockName="Block 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">Bond</facActual>
+<facActual id="B">3</facActual>
+<facActual id="C">3</facActual>
+<facActual id="D">1.25</facActual>
+<facActual id="E">Yes</facActual>
+<facActual id="F">No</facActual>
+<facActual id="G">Yes</facActual>
+<facActual id="H">Yes</facActual>
+<resVal id="1">2.9</resVal>
+</run>
+<run stdNo="11" dsnId="12" runNo="13" blockNo="0" blockName="Block 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">Regular</facActual>
+<facActual id="B">4.75</facActual>
+<facActual id="C">3</facActual>
+<facActual id="D">2</facActual>
+<facActual id="E">Yes</facActual>
+<facActual id="F">No</facActual>
+<facActual id="G">Yes</facActual>
+<facActual id="H">No</facActual>
+<resVal id="1">3.2</resVal>
+</run>
+<run stdNo="1" dsnId="2" runNo="14" blockNo="0" blockName="Block 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">Regular</facActual>
+<facActual id="B">3</facActual>
+<facActual id="C">3</facActual>
+<facActual id="D">1.25</facActual>
+<facActual id="E">No</facActual>
+<facActual id="F">No</facActual>
+<facActual id="G">No</facActual>
+<facActual id="H">No</facActual>
+<resVal id="1">2.5</resVal>
+</run>
+<run stdNo="16" dsnId="17" runNo="15" blockNo="0" blockName="Block 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">Bond</facActual>
+<facActual id="B">4.75</facActual>
+<facActual id="C">4.75</facActual>
+<facActual id="D">2</facActual>
+<facActual id="E">Yes</facActual>
+<facActual id="F">Yes</facActual>
+<facActual id="G">Yes</facActual>
+<facActual id="H">Yes</facActual>
+<resVal id="1">3</resVal>
+</run>
+<run stdNo="9" dsnId="10" runNo="16" blockNo="0" blockName="Block 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">Regular</facActual>
+<facActual id="B">3</facActual>
+<facActual id="C">3</facActual>
+<facActual id="D">2</facActual>
+<facActual id="E">No</facActual>
+<facActual id="F">Yes</facActual>
+<facActual id="G">Yes</facActual>
+<facActual id="H">Yes</facActual>
+<resVal id="1">2.4</resVal>
+</run>
+<responseModel id="1">
+<transform id="0" name="None"/>
+</responseModel>
+<optimization models="10">
+<criteria modType="Factor" id="1" goal="InRange" type="Categoric" target="0" limitLow="0" limitHigh="1" weightLow="1" weightHigh="1" overlayLow="Missing" overlayHigh="Missing" importance="3" coding="Actual" scale="Transform" displayScale="Original"/>
+<criteria modType="Factor" id="2" goal="InRange" type="Numeric" target="3.875" limitLow="3" limitHigh="4.75" weightLow="1" weightHigh="1" overlayLow="Missing" overlayHigh="Missing" importance="3" coding="Actual" scale="Transform" displayScale="Original"/>
+<criteria modType="Factor" id="3" goal="InRange" type="Numeric" target="3.875" limitLow="3" limitHigh="4.75" weightLow="1" weightHigh="1" overlayLow="Missing" overlayHigh="Missing" importance="3" coding="Actual" scale="Transform" displayScale="Original"/>
+<criteria modType="Factor" id="4" goal="InRange" type="Numeric" target="1.625" limitLow="1.25" limitHigh="2" weightLow="1" weightHigh="1" overlayLow="Missing" overlayHigh="Missing" importance="3" coding="Actual" scale="Transform" displayScale="Original"/>
+<criteria modType="Factor" id="5" goal="InRange" type="Categoric" target="0" limitLow="0" limitHigh="1" weightLow="1" weightHigh="1" overlayLow="Missing" overlayHigh="Missing" importance="3" coding="Actual" scale="Transform" displayScale="Original"/>
+<criteria modType="Factor" id="6" goal="InRange" type="Categoric" target="0" limitLow="0" limitHigh="1" weightLow="1" weightHigh="1" overlayLow="Missing" overlayHigh="Missing" importance="3" coding="Actual" scale="Transform" displayScale="Original"/>
+<criteria modType="Factor" id="7" goal="InRange" type="Categoric" target="0" limitLow="0" limitHigh="1" weightLow="1" weightHigh="1" overlayLow="Missing" overlayHigh="Missing" importance="3" coding="Actual" scale="Transform" displayScale="Original"/>
+<criteria modType="Factor" id="8" goal="InRange" type="Categoric" target="0" limitLow="0" limitHigh="1" weightLow="1" weightHigh="1" overlayLow="Missing" overlayHigh="Missing" importance="3" coding="Actual" scale="Transform" displayScale="Original"/>
+<criteria modType="Response" id="1" goal="None" type="Numeric" target="2.8" limitLow="1.9" limitHigh="3.7" weightLow="1" weightHigh="1" overlayLow="Missing" overlayHigh="Missing" importance="3" coding="Actual" scale="Transform" displayScale="Original"/>
+<criteria modType="POE" id="1" goal="None" type="Numeric" target="Missing" limitLow="Missing" limitHigh="Missing" weightLow="1" weightHigh="1" overlayLow="Missing" overlayHigh="Missing" importance="3" coding="Coded" scale="Transform" displayScale="Original"/>
+</optimization>
+<buildInfo noOfCenterPoints="0" noOfFullFactors="4" baseFactors="ABCD" noOfReplicates="1" buildTime="0">
+<factorGenerator generator="ABC"/>
+<factorGenerator generator="BCD"/>
+<factorGenerator generator="ACD"/>
+<factorGenerator generator="ABD"/>
+</buildInfo>
+</DEXXMLDoc>
